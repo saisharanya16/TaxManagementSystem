@@ -1,0 +1,7 @@
+C:\Users\H660445\source\repos\TaxManagementSystem\TaxManagementSystem\obj\Debug\TaxManagementSystem.csproj.AssemblyReference.cache
+C:\Users\H660445\source\repos\TaxManagementSystem\TaxManagementSystem\obj\Debug\TaxManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\H660445\source\repos\TaxManagementSystem\TaxManagementSystem\bin\Debug\TaxManagementSystem.exe.config
+C:\Users\H660445\source\repos\TaxManagementSystem\TaxManagementSystem\bin\Debug\TaxManagementSystem.exe
+C:\Users\H660445\source\repos\TaxManagementSystem\TaxManagementSystem\bin\Debug\TaxManagementSystem.pdb
+C:\Users\H660445\source\repos\TaxManagementSystem\TaxManagementSystem\obj\Debug\TaxManagementSystem.exe
+C:\Users\H660445\source\repos\TaxManagementSystem\TaxManagementSystem\obj\Debug\TaxManagementSystem.pdb
